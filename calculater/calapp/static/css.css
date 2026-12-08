@@ -1,0 +1,12 @@
+.calculater
+{
+    border: 2px solid black;
+    width: 11.3%;
+    padding: 8px;
+    background: #110d0d;
+}
+button
+{
+    border: 3px solid black;
+    margin: 5px
+}
