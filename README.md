@@ -39,7 +39,6 @@ home.html
             <input type="text" id="display" disabled>
             <br><br><br>
             <button onclick="remove()">C</button>
-            <button onclick="backspace()">&larr;</button>
             <button onclick="show('/')">/</button>
             <br>
             <button onclick="show('1')">1</button>
@@ -91,11 +90,7 @@ function show(a)
 {
     document.getElementById('display').value+=a;
 }
-function backspace()
-{
-    var expr=document.getElementById('display').value;
-    document.getElementById('display').value=expr.slice(0,-1);
-}
+
 function remove()
 {
     document.getElementById('display').value="";
@@ -103,6 +98,7 @@ function remove()
 
 ```
 ## OUTPUT:
-![alt text](image.png)
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/b21d1c62-b599-47df-9c33-620dc143fff7" />
+
 ## RESULT:
 The program for designing a standard calculator using HTML, CSS and JavaScript is executed successfully.
